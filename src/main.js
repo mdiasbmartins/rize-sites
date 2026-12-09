@@ -107,7 +107,7 @@ app.innerHTML = `
           <article class="portfolio-card">
             <div style="width:100%; aspect-ratio:16/9; overflow:hidden; border:1px solid rgba(255,255,255,.12); border-radius:12px; background:#101010;">
               <img
-                src="/portfolio/trono.png"
+                src="/portfolio/trono.png" loading="lazy" decoding="async" draggable="false"
                 alt="Projeto demonstrativo Trono Barbearia"
                 style="width:100%; height:100%; object-fit:contain; display:block;"
               >
@@ -117,7 +117,7 @@ app.innerHTML = `
           <article class="portfolio-card">
             <div style="width:100%; aspect-ratio:16/9; overflow:hidden; border:1px solid rgba(255,255,255,.12); border-radius:12px; background:#101010;">
               <img
-                src="/portfolio/bpo.png"
+                src="/portfolio/bpo.png" loading="lazy" decoding="async" draggable="false"
                 alt="Projeto demonstrativo Kamila Beltrão BPO Financeiro"
                 style="width:100%; height:100%; object-fit:contain; display:block;"
               >
@@ -127,7 +127,7 @@ app.innerHTML = `
           <article class="portfolio-card">
             <div style="width:100%; aspect-ratio:16/9; overflow:hidden; border:1px solid rgba(255,255,255,.12); border-radius:12px; background:#101010;">
               <img
-                src="/portfolio/perfumes.png"
+                src="/portfolio/perfumes.png" loading="lazy" decoding="async" draggable="false"
                 alt="Projeto demonstrativo VK Perfumes"
                 style="width:100%; height:100%; object-fit:contain; display:block;"
               >
