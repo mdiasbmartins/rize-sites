@@ -409,7 +409,11 @@ function restartCarousel() {
 carousel.addEventListener('mouseenter', stopCarousel);
 carousel.addEventListener('mouseleave', startCarousel);
 carousel.addEventListener('focusin', stopCarousel);
-carousel.addEventListener('focusout', startCarousel);
+carousel.addEventListener('focusout', (event) => {
+  if (!carousel.contains(event.relatedTarget)) {
+    startCarousel();
+  }
+});
 
 goToSlide(0);
 startCarousel();
