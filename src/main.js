@@ -444,3 +444,46 @@ carousel.addEventListener('focusout', startCarousel);
 
 goToSlide(0);
 startCarousel();
+
+/* ARRASTE DO PORTFÓLIO */
+
+let dragStartX = 0;
+let isDragging = false;
+
+portfolioTrack.addEventListener('pointerdown', (event) => {
+  if (event.pointerType === 'mouse' && event.button !== 0) return;
+
+  dragStartX = event.clientX;
+  isDragging = true;
+  stopCarousel();
+});
+
+portfolioTrack.addEventListener('pointerup', (event) => {
+  if (!isDragging) return;
+
+  const dragDistance = event.clientX - dragStartX;
+
+  if (dragDistance < -50) {
+    goToSlide(currentSlide + 1);
+  } else if (dragDistance > 50) {
+    goToSlide(currentSlide - 1);
+  }
+
+  isDragging = false;
+  startCarousel();
+});
+
+portfolioTrack.addEventListener('pointercancel', () => {
+  isDragging = false;
+  startCarousel();
+});
+
+portfolioTrack.addEventListener('lostpointercapture', () => {
+  isDragging = false;
+  startCarousel();
+});
+
+portfolioTrack.addEventListener('pointerdown', (event) => {
+  portfolioTrack.setPointerCapture(event.pointerId);
+});
+
