@@ -933,3 +933,16 @@ button {
   object-position: center;
   display: block;
 }
+
+
+/* FOCO VISÍVEL PARA NAVEGAÇÃO POR TECLADO */
+:where(a, button):focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 4px;
+}
+
+.menu-toggle:focus-visible,
+.portfolio-arrow:focus-visible,
+.portfolio-dot:focus-visible {
+  outline-color: var(--yellow);
+}
