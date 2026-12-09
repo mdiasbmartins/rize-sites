@@ -5,13 +5,26 @@ import './css/responsive.css';
 const app = document.querySelector('#app');
 
 app.innerHTML = `
-  <header class="header" data-reveal>
+  <header class="header">
     <a href="#inicio" class="logo">RIZE<span>.</span>sites</a>
 
-    <nav class="navigation">
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="Abrir menu"
+      aria-expanded="false"
+      aria-controls="main-navigation"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="navigation" id="main-navigation">
       <a href="#inicio">Início</a>
       <a href="#projetos">Projetos</a>
       <a href="#beneficios">Benefícios</a>
+      <a href="#processo">Como funciona</a>
       <a href="#planos">Planos</a>
     </nav>
 
@@ -21,30 +34,58 @@ app.innerHTML = `
   </header>
 
   <main>
+    <!-- APRESENTAÇÃO -->
     <section class="hero" id="inicio">
-      <span class="eyebrow" data-reveal>
-        SUA PRESENÇA DIGITAL COMEÇA AQUI
-      </span>
+      <div class="hero-content">
+        <span class="eyebrow" data-reveal>
+          SUA PRESENÇA DIGITAL COMEÇA AQUI
+        </span>
 
-      <h1 data-reveal>
-        Seu negócio merece
-        <span>um site profissional.</span>
-      </h1>
+        <h1 data-reveal>
+          Seu negócio merece
+          <span>um site profissional.</span>
+        </h1>
 
-      <p data-reveal>
-        Criamos sites modernos para destacar sua empresa,
-        conquistar clientes e fortalecer sua presença na internet.
-      </p>
+        <p data-reveal>
+          Criamos sites modernos para destacar sua empresa,
+          conquistar clientes e fortalecer sua presença na internet.
+        </p>
 
-      <a href="#contato" class="button-primary" data-reveal>
-        Entre em contato
-      </a>
+        <a href="#contato" class="button-primary" data-reveal>
+          Entre em contato
+        </a>
 
-      <span class="hero-note" data-reveal>
-        Design profissional · Responsivo · Moderno
-      </span>
+        <span class="hero-note" data-reveal>
+          Design profissional · Responsivo · Moderno
+        </span>
+      </div>
+
+      <div class="hero-visual" data-reveal aria-label="Ilustração de um site em notebook e celular">
+        <div class="device-glow"></div>
+
+        <div class="laptop">
+          <div class="laptop-screen">
+            <div class="mockup-site">
+              <span class="mockup-logo">RIZE<span>.</span>sites</span>
+              <div class="mockup-line"></div>
+              <strong>Seu negócio<br>no próximo nível.</strong>
+              <div class="mockup-button">Seu site começa aqui</div>
+            </div>
+          </div>
+          <div class="laptop-base"></div>
+        </div>
+
+        <div class="phone">
+          <div class="phone-screen">
+            <span class="mockup-logo">RIZE<span>.</span>sites</span>
+            <strong>Seu negócio<br>no próximo nível.</strong>
+            <div class="mockup-button">Saiba mais</div>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- FAIXA PROMOCIONAL -->
     <div class="promo-strip">
       <div class="promo-track">
         <span>DOMÍNIO .COM.BR GRÁTIS POR 1 ANO</span>
@@ -54,55 +95,192 @@ app.innerHTML = `
       </div>
     </div>
 
-    <section class="section" id="projetos">
-      <span class="eyebrow" data-reveal>NOSSO TRABALHO</span>
-      <h2 data-reveal>Projetos que ganham destaque.</h2>
-      <p data-reveal>
-        Conheça alguns exemplos de experiências digitais.
-      </p>
+    <!-- PORTFÓLIO -->
+    <section class="section portfolio-section" id="projetos">
+      <div class="section-heading" data-reveal>
+        <span class="eyebrow">NOSSO PORTFÓLIO</span>
+        <h2>Projetos que ganham destaque.</h2>
+        <p>
+          Cada negócio merece uma presença digital
+          com personalidade e profissionalismo.
+        </p>
+      </div>
 
-      <div class="projects-placeholder">
-        <div class="project-card" data-reveal>
-          <span>01 / PROJETO</span>
-          <h3>Seu próximo projeto começa aqui.</h3>
-          <p>Apresentação profissional para sua empresa.</p>
+      <div class="portfolio-carousel" data-reveal>
+        <div class="portfolio-track">
+
+          <article class="portfolio-card">
+            <div class="portfolio-placeholder placeholder-one">
+              <span class="placeholder-symbol">01</span>
+              <span class="placeholder-label">SITE INSTITUCIONAL</span>
+              <strong>Uma marca.<br>Uma presença.</strong>
+              <span class="placeholder-status">DEMONSTRAÇÃO EM PREPARAÇÃO</span>
+            </div>
+            <div class="portfolio-info">
+              <span>01 / INSTITUCIONAL</span>
+              <h3>Apresente sua empresa.</h3>
+              <p>Espaço reservado para um projeto demonstrativo.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-placeholder placeholder-two">
+              <span class="placeholder-symbol">02</span>
+              <span class="placeholder-label">NEGÓCIOS E SERVIÇOS</span>
+              <strong>Seu serviço<br>em evidência.</strong>
+              <span class="placeholder-status">DEMONSTRAÇÃO EM PREPARAÇÃO</span>
+            </div>
+            <div class="portfolio-info">
+              <span>02 / SERVIÇOS</span>
+              <h3>Valorize seu trabalho.</h3>
+              <p>Espaço reservado para um projeto demonstrativo.</p>
+            </div>
+          </article>
+
+          <article class="portfolio-card">
+            <div class="portfolio-placeholder placeholder-three">
+              <span class="placeholder-symbol">03</span>
+              <span class="placeholder-label">LANDING PAGE</span>
+              <strong>Uma experiência<br>que conecta.</strong>
+              <span class="placeholder-status">DEMONSTRAÇÃO EM PREPARAÇÃO</span>
+            </div>
+            <div class="portfolio-info">
+              <span>03 / LANDING PAGE</span>
+              <h3>Conquiste atenção.</h3>
+              <p>Espaço reservado para um projeto demonstrativo.</p>
+            </div>
+          </article>
+
         </div>
 
-        <div class="project-card" data-reveal>
-          <span>02 / PROJETO</span>
-          <h3>Sua marca merece destaque.</h3>
-          <p>Design moderno e experiência digital.</p>
+        <div class="portfolio-controls">
+          <button class="portfolio-arrow portfolio-prev" type="button" aria-label="Projeto anterior">
+            &#8592;
+          </button>
+          <div class="portfolio-dots" aria-label="Navegação do portfólio"></div>
+          <button class="portfolio-arrow portfolio-next" type="button" aria-label="Próximo projeto">
+            &#8594;
+          </button>
         </div>
       </div>
     </section>
 
-    <section class="section" id="beneficios">
-      <span class="eyebrow" data-reveal>POR QUE TER UM SITE?</span>
-      <h2 data-reveal>Sua empresa merece ser encontrada.</h2>
-      <p data-reveal>
-        Apresente seus serviços, fortaleça sua marca
-        e facilite o contato com seus clientes.
+    <!-- BENEFÍCIOS -->
+    <section class="section benefits-section" id="beneficios">
+      <div class="benefits-visual" data-reveal>
+        <div class="benefits-orbit"></div>
+        <div class="benefits-phone">
+          <div class="benefits-chart">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <strong>+</strong>
+          <small>PRESENÇA DIGITAL</small>
+        </div>
+      </div>
+
+      <div class="benefits-content" data-reveal>
+        <span class="eyebrow">POR QUE TER UM SITE?</span>
+        <h2>Sua empresa merece ser encontrada.</h2>
+        <p>
+          Apresente seus serviços, fortaleça sua marca
+          e facilite o contato com seus clientes.
+        </p>
+
+        <ul class="benefits-list">
+          <li>Mais visibilidade para sua empresa</li>
+          <li>Apresentação profissional dos serviços</li>
+          <li>Mais facilidade para receber contatos</li>
+          <li>Presença digital para sua marca</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="section process-section" id="processo">
+      <div class="section-heading" data-reveal>
+        <span class="eyebrow">SIMPLES E DIRETO</span>
+        <h2>Como funciona?</h2>
+        <p>
+          Um processo objetivo para tirar seu projeto do papel.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card" data-reveal>
+          <span class="process-number">01</span>
+          <div class="process-icon">01</div>
+          <h3>Entre em contato</h3>
+          <p>
+            Conversamos sobre sua empresa e entendemos
+            o que você precisa.
+          </p>
+        </article>
+
+        <article class="process-card" data-reveal>
+          <span class="process-number">02</span>
+          <div class="process-icon">02</div>
+          <h3>Desenvolvimento</h3>
+          <p>
+            Criamos uma apresentação digital moderna
+            para sua marca.
+          </p>
+        </article>
+
+        <article class="process-card" data-reveal>
+          <span class="process-number">03</span>
+          <div class="process-icon">03</div>
+          <h3>Seu site no ar</h3>
+          <p>
+            Após a finalização e aprovação,
+            seu projeto estará pronto para ser publicado.
+          </p>
+        </article>
+      </div>
+
+      <p class="delivery-note" data-reveal>
+        Prazo de entrega: até 24 horas, conforme as condições do projeto.
       </p>
     </section>
 
+    <!-- PREÇOS -->
     <section class="section pricing" id="planos">
-      <span class="eyebrow" data-reveal>INVESTIMENTO</span>
-      <h2 data-reveal>Simples, transparente e profissional.</h2>
+      <div class="pricing-intro" data-reveal>
+        <span class="eyebrow">INVESTIMENTO</span>
+        <h2>Simples, transparente e profissional.</h2>
+        <p>
+          Um investimento para fortalecer
+          a presença digital do seu negócio.
+        </p>
+      </div>
 
       <div class="price-card" data-reveal>
-        <span>CRIAÇÃO DO SITE</span>
+        <span class="price-label">CRIAÇÃO DO SITE</span>
         <h3>R$ 300,00</h3>
-        <p>Mensalidade de R$ 249,90.</p>
+
+        <div class="price-divider"></div>
+
+        <p>Mensalidade de <strong>R$ 249,90</strong>.</p>
         <p>Domínio .com.br grátis por 1 ano.</p>
+
         <a href="#contato" class="button-primary">
           Entre em contato
         </a>
       </div>
     </section>
 
-    <section class="section" id="contato">
-      <span class="eyebrow" data-reveal>VAMOS CONVERSAR?</span>
-      <h2 data-reveal>Seu próximo site começa aqui.</h2>
+    <!-- CONTATO -->
+    <section class="section contact-section" id="contato">
+      <div class="contact-content" data-reveal>
+        <span class="eyebrow">VAMOS CONVERSAR?</span>
+        <h2>Seu próximo site começa aqui.</h2>
+        <p>
+          Conte um pouco sobre seu negócio.
+          Vamos conversar sobre seu projeto.
+        </p>
+      </div>
 
       <a
         href="https://wa.me/5581992458807"
@@ -133,6 +311,33 @@ app.innerHTML = `
   </footer>
 `;
 
+/* MENU MOBILE */
+
+const menuToggle = document.querySelector('.menu-toggle');
+const navigation = document.querySelector('.navigation');
+
+menuToggle.addEventListener('click', () => {
+  const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+
+  menuToggle.setAttribute('aria-expanded', String(!isOpen));
+  menuToggle.setAttribute(
+    'aria-label',
+    isOpen ? 'Abrir menu' : 'Fechar menu'
+  );
+
+  navigation.classList.toggle('menu-open', !isOpen);
+});
+
+navigation.querySelectorAll('a').forEach((link) => {
+  link.addEventListener('click', () => {
+    menuToggle.setAttribute('aria-expanded', 'false');
+    menuToggle.setAttribute('aria-label', 'Abrir menu');
+    navigation.classList.remove('menu-open');
+  });
+});
+
+/* ANIMAÇÕES DE ENTRADA */
+
 const revealElements = document.querySelectorAll('[data-reveal]');
 
 if ('IntersectionObserver' in window) {
@@ -151,11 +356,91 @@ if ('IntersectionObserver' in window) {
     }
   );
 
-  revealElements.forEach((element) => {
-    observer.observe(element);
-  });
+  revealElements.forEach((element) => observer.observe(element));
 } else {
   revealElements.forEach((element) => {
     element.classList.add('is-visible');
   });
 }
+
+/* CARROSSEL DO PORTFÓLIO */
+
+const portfolioTrack = document.querySelector('.portfolio-track');
+const portfolioCards = [...document.querySelectorAll('.portfolio-card')];
+const portfolioDots = document.querySelector('.portfolio-dots');
+const previousButton = document.querySelector('.portfolio-prev');
+const nextButton = document.querySelector('.portfolio-next');
+const carousel = document.querySelector('.portfolio-carousel');
+
+let currentSlide = 0;
+let carouselTimer;
+
+portfolioCards.forEach((card, index) => {
+  const dot = document.createElement('button');
+
+  dot.type = 'button';
+  dot.className = 'portfolio-dot';
+  dot.setAttribute('aria-label', 'Ver projeto ' + (index + 1));
+
+  dot.addEventListener('click', () => {
+    goToSlide(index);
+    restartCarousel();
+  });
+
+  portfolioDots.appendChild(dot);
+});
+
+const dots = [...document.querySelectorAll('.portfolio-dot')];
+
+function goToSlide(index) {
+  currentSlide = (index + portfolioCards.length) % portfolioCards.length;
+
+  portfolioTrack.style.transform =
+    'translateX(-' + (currentSlide * 100) + '%)';
+
+  dots.forEach((dot, dotIndex) => {
+    dot.classList.toggle('active', dotIndex === currentSlide);
+    dot.setAttribute(
+      'aria-current',
+      dotIndex === currentSlide ? 'true' : 'false'
+    );
+  });
+}
+
+previousButton.addEventListener('click', () => {
+  goToSlide(currentSlide - 1);
+  restartCarousel();
+});
+
+nextButton.addEventListener('click', () => {
+  goToSlide(currentSlide + 1);
+  restartCarousel();
+});
+
+function stopCarousel() {
+  clearInterval(carouselTimer);
+}
+
+function startCarousel() {
+  stopCarousel();
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    return;
+  }
+
+  carouselTimer = setInterval(() => {
+    goToSlide(currentSlide + 1);
+  }, 4000);
+}
+
+function restartCarousel() {
+  startCarousel();
+}
+
+carousel.addEventListener('mouseenter', stopCarousel);
+carousel.addEventListener('mouseleave', startCarousel);
+carousel.addEventListener('focusin', stopCarousel);
+carousel.addEventListener('focusout', startCarousel);
+
+goToSlide(0);
+startCarousel();
