@@ -19,7 +19,6 @@ app.innerHTML = `
       <span></span>
       <span></span>
     </button>
-
     <nav class="navigation" id="main-navigation">
       <a href="#inicio">Início</a>
       <a href="#projetos">Projetos</a>
@@ -32,7 +31,6 @@ app.innerHTML = `
       Entre em contato
     </a>
   </header>
-
   <main>
     <!-- APRESENTAÇÃO -->
     <section class="hero" id="inicio">
@@ -50,7 +48,6 @@ app.innerHTML = `
           Criamos sites modernos para destacar sua empresa,
           conquistar clientes e fortalecer sua presença na internet.
         </p>
-
         <a href="#contato" class="button-primary" data-reveal>
           Entre em contato
         </a>
@@ -62,7 +59,6 @@ app.innerHTML = `
 
       <div class="hero-visual" data-reveal aria-label="Ilustração de um site em notebook e celular">
         <div class="device-glow"></div>
-
         <div class="laptop">
           <div class="laptop-screen">
             <div class="mockup-site">
@@ -74,7 +70,6 @@ app.innerHTML = `
           </div>
           <div class="laptop-base"></div>
         </div>
-
         <div class="phone">
           <div class="phone-screen">
             <span class="mockup-logo">RIZE<span>.</span>sites</span>
@@ -110,44 +105,32 @@ app.innerHTML = `
         <div class="portfolio-track">
 
           <article class="portfolio-card">
-            <div class="portfolio-placeholder placeholder-one">
-              <span class="placeholder-symbol">01</span>
-              <span class="placeholder-label">SITE INSTITUCIONAL</span>
-              <strong>Uma marca.<br>Uma presença.</strong>
-              <span class="placeholder-status">DEMONSTRAÇÃO EM PREPARAÇÃO</span>
-            </div>
-            <div class="portfolio-info">
-              <span>01 / INSTITUCIONAL</span>
-              <h3>Apresente sua empresa.</h3>
-              <p>Espaço reservado para um projeto demonstrativo.</p>
+            <div style="width:100%; aspect-ratio:16/9; overflow:hidden; border:1px solid rgba(255,255,255,.12); border-radius:12px; background:#101010;">
+              <img
+                src="/portfolio/trono.png"
+                alt="Projeto demonstrativo Trono Barbearia"
+                style="width:100%; height:100%; object-fit:contain; display:block;"
+              >
             </div>
           </article>
 
           <article class="portfolio-card">
-            <div class="portfolio-placeholder placeholder-two">
-              <span class="placeholder-symbol">02</span>
-              <span class="placeholder-label">NEGÓCIOS E SERVIÇOS</span>
-              <strong>Seu serviço<br>em evidência.</strong>
-              <span class="placeholder-status">DEMONSTRAÇÃO EM PREPARAÇÃO</span>
-            </div>
-            <div class="portfolio-info">
-              <span>02 / SERVIÇOS</span>
-              <h3>Valorize seu trabalho.</h3>
-              <p>Espaço reservado para um projeto demonstrativo.</p>
+            <div style="width:100%; aspect-ratio:16/9; overflow:hidden; border:1px solid rgba(255,255,255,.12); border-radius:12px; background:#101010;">
+              <img
+                src="/portfolio/bpo.png"
+                alt="Projeto demonstrativo Kamila Beltrão BPO Financeiro"
+                style="width:100%; height:100%; object-fit:contain; display:block;"
+              >
             </div>
           </article>
 
           <article class="portfolio-card">
-            <div class="portfolio-placeholder placeholder-three">
-              <span class="placeholder-symbol">03</span>
-              <span class="placeholder-label">LANDING PAGE</span>
-              <strong>Uma experiência<br>que conecta.</strong>
-              <span class="placeholder-status">DEMONSTRAÇÃO EM PREPARAÇÃO</span>
-            </div>
-            <div class="portfolio-info">
-              <span>03 / LANDING PAGE</span>
-              <h3>Conquiste atenção.</h3>
-              <p>Espaço reservado para um projeto demonstrativo.</p>
+            <div style="width:100%; aspect-ratio:16/9; overflow:hidden; border:1px solid rgba(255,255,255,.12); border-radius:12px; background:#101010;">
+              <img
+                src="/portfolio/perfumes.png"
+                alt="Projeto demonstrativo VK Perfumes"
+                style="width:100%; height:100%; object-fit:contain; display:block;"
+              >
             </div>
           </article>
 
@@ -180,7 +163,6 @@ app.innerHTML = `
           <small>PRESENÇA DIGITAL</small>
         </div>
       </div>
-
       <div class="benefits-content" data-reveal>
         <span class="eyebrow">POR QUE TER UM SITE?</span>
         <h2>Sua empresa merece ser encontrada.</h2>
@@ -188,7 +170,6 @@ app.innerHTML = `
           Apresente seus serviços, fortaleça sua marca
           e facilite o contato com seus clientes.
         </p>
-
         <ul class="benefits-list">
           <li>Mais visibilidade para sua empresa</li>
           <li>Apresentação profissional dos serviços</li>
@@ -207,7 +188,6 @@ app.innerHTML = `
           Um processo objetivo para tirar seu projeto do papel.
         </p>
       </div>
-
       <div class="process-grid">
         <article class="process-card" data-reveal>
           <span class="process-number">01</span>
@@ -218,7 +198,6 @@ app.innerHTML = `
             o que você precisa.
           </p>
         </article>
-
         <article class="process-card" data-reveal>
           <span class="process-number">02</span>
           <div class="process-icon">02</div>
@@ -228,7 +207,6 @@ app.innerHTML = `
             para sua marca.
           </p>
         </article>
-
         <article class="process-card" data-reveal>
           <span class="process-number">03</span>
           <div class="process-icon">03</div>
@@ -259,7 +237,6 @@ app.innerHTML = `
       <div class="price-card" data-reveal>
         <span class="price-label">CRIAÇÃO DO SITE</span>
         <h3>R$ 300,00</h3>
-
         <div class="price-divider"></div>
 
         <p>Mensalidade de <strong>R$ 249,90</strong>.</p>
@@ -281,7 +258,6 @@ app.innerHTML = `
           Vamos conversar sobre seu projeto.
         </p>
       </div>
-
       <a
         href="https://wa.me/5581992458807"
         target="_blank"
@@ -304,7 +280,6 @@ app.innerHTML = `
       </a>
     </section>
   </main>
-
   <footer class="footer">
     <a href="#inicio" class="logo">RIZE<span>.</span>sites</a>
     <p>© ${new Date().getFullYear()} RIZE.sites. Todos os direitos reservados.</p>
@@ -318,7 +293,6 @@ const navigation = document.querySelector('.navigation');
 
 menuToggle.addEventListener('click', () => {
   const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
-
   menuToggle.setAttribute('aria-expanded', String(!isOpen));
   menuToggle.setAttribute(
     'aria-label',
@@ -355,7 +329,6 @@ if ('IntersectionObserver' in window) {
       rootMargin: '0px 0px -35px 0px'
     }
   );
-
   revealElements.forEach((element) => observer.observe(element));
 } else {
   revealElements.forEach((element) => {
@@ -394,7 +367,6 @@ const dots = [...document.querySelectorAll('.portfolio-dot')];
 
 function goToSlide(index) {
   currentSlide = (index + portfolioCards.length) % portfolioCards.length;
-
   portfolioTrack.style.transform =
     'translateX(-' + (currentSlide * 100) + '%)';
 
@@ -452,7 +424,6 @@ let isDragging = false;
 
 portfolioTrack.addEventListener('pointerdown', (event) => {
   if (event.pointerType === 'mouse' && event.button !== 0) return;
-
   dragStartX = event.clientX;
   isDragging = true;
   stopCarousel();
@@ -486,4 +457,3 @@ portfolioTrack.addEventListener('lostpointercapture', () => {
 portfolioTrack.addEventListener('pointerdown', (event) => {
   portfolioTrack.setPointerCapture(event.pointerId);
 });
-
