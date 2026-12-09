@@ -410,11 +410,21 @@ button {
   overflow: hidden;
 }
 
+
 .portfolio-track {
   display: flex;
   transition: transform .65s cubic-bezier(.22,.61,.36,1);
   will-change: transform;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
 }
+
+.portfolio-track:active {
+  cursor: grabbing;
+}
+
 
 .portfolio-card {
   flex: 0 0 100%;
