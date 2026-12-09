@@ -118,6 +118,11 @@
     font-size: 38px;
   }
 
+  #contato {
+    padding-top: 85px;
+    padding-bottom: 85px;
+  }
+
   .footer {
     padding: 35px 22px;
     flex-direction: column;
