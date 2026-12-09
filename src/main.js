@@ -107,7 +107,7 @@ app.innerHTML = `
           <article class="portfolio-card">
             <div style="width:100%; aspect-ratio:16/9; overflow:hidden; border:0; border-radius:12px; background:#101010;">
               <img
-                src="https://images.unsplash.com/photo-1792523227995-9ac04cf1d94d?auto=format&fit=crop&fm=jpg&q=85&w=1920" loading="lazy" decoding="async" draggable="false"
+                src="https://images.unsplash.com/photo-1792523227995-9ac04cf1d94d?auto=format&fit=crop&q=75&w=1440" loading="lazy" decoding="async" draggable="false"
                 alt="Projeto demonstrativo Trono Barbearia"
                 style="width:100%; height:100%; object-fit:cover; object-position:center; display:block;"
               >
@@ -117,7 +117,7 @@ app.innerHTML = `
           <article class="portfolio-card">
             <div style="width:100%; aspect-ratio:16/9; overflow:hidden; border:0; border-radius:12px; background:#101010;">
               <img
-                src="https://images.unsplash.com/photo-1707902665498-a202981fb5ac?auto=format&fit=crop&fm=jpg&q=85&w=1920" loading="lazy" decoding="async" draggable="false"
+                src="https://images.unsplash.com/photo-1707902665498-a202981fb5ac?auto=format&fit=crop&q=75&w=1440" loading="lazy" decoding="async" draggable="false"
                 alt="Projeto demonstrativo Kamila Beltrão BPO Financeiro"
                 style="width:100%; height:100%; object-fit:cover; object-position:center; display:block;"
               >
@@ -127,7 +127,7 @@ app.innerHTML = `
           <article class="portfolio-card">
             <div style="width:100%; aspect-ratio:16/9; overflow:hidden; border:0; border-radius:12px; background:#101010;">
               <img
-                src="https://images.unsplash.com/photo-1718466044521-d38654f3ba0a?auto=format&fit=crop&fm=jpg&q=85&w=1920" loading="lazy" decoding="async" draggable="false"
+                src="https://images.unsplash.com/photo-1718466044521-d38654f3ba0a?auto=format&fit=crop&q=75&w=1440" loading="lazy" decoding="async" draggable="false"
                 alt="Projeto demonstrativo VK Perfumes"
                 style="width:100%; height:100%; object-fit:cover; object-position:center; display:block;"
               >
