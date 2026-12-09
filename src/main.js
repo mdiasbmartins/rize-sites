@@ -45,8 +45,8 @@ app.innerHTML = `
         </h1>
 
         <p data-reveal>
-          Criamos sites modernos para destacar sua empresa,
-          conquistar clientes e fortalecer sua presença na internet.
+          Criamos sites profissionais que valorizam sua marca, apresentam
+          seus serviços e facilitam a conexão com seus futuros clientes.
         </p>
         <a href="#contato" class="button-primary" data-reveal>
           Entre em contato
@@ -94,10 +94,10 @@ app.innerHTML = `
     <section class="section portfolio-section" id="projetos">
       <div class="section-heading" data-reveal>
         <span class="eyebrow">NOSSO PORTFÓLIO</span>
-        <h2>Projetos que ganham destaque.</h2>
+        <h2>Projetos que transformam ideias em presença digital.</h2>
         <p>
-          Cada negócio merece uma presença digital
-          com personalidade e profissionalismo.
+          Conheça algumas demonstrações visuais de como sua marca
+          pode se apresentar na internet.
         </p>
       </div>
 
@@ -165,16 +165,16 @@ app.innerHTML = `
       </div>
       <div class="benefits-content" data-reveal>
         <span class="eyebrow">POR QUE TER UM SITE?</span>
-        <h2>Sua empresa merece ser encontrada.</h2>
+        <h2>Sua empresa merece uma presença digital à altura.</h2>
         <p>
-          Apresente seus serviços, fortaleça sua marca
+          Apresente seus serviços com clareza, fortaleça sua identidade
           e facilite o contato com seus clientes.
         </p>
         <ul class="benefits-list">
-          <li>Mais visibilidade para sua empresa</li>
-          <li>Apresentação profissional dos serviços</li>
-          <li>Mais facilidade para receber contatos</li>
-          <li>Presença digital para sua marca</li>
+          <li>Mais visibilidade para sua marca.</li>
+          <li>Apresentação profissional dos seus serviços.</li>
+          <li>Comunicação acessível com seus clientes.</li>
+          <li>Seu negócio disponível na internet.</li>
         </ul>
       </div>
     </section>
@@ -183,37 +183,34 @@ app.innerHTML = `
     <section class="section process-section" id="processo">
       <div class="section-heading" data-reveal>
         <span class="eyebrow">SIMPLES E DIRETO</span>
-        <h2>Como funciona?</h2>
+        <h2>Do primeiro contato à publicação do seu site.</h2>
         <p>
-          Um processo objetivo para tirar seu projeto do papel.
+          Um processo simples, organizado e pensado para tirar seu projeto do papel.
         </p>
       </div>
       <div class="process-grid">
         <article class="process-card" data-reveal>
           <span class="process-number">01</span>
           <div class="process-icon">01</div>
-          <h3>Entre em contato</h3>
+          <h3>Vamos conversar</h3>
           <p>
-            Conversamos sobre sua empresa e entendemos
-            o que você precisa.
+            Entendemos seu negócio e suas necessidades.
           </p>
         </article>
         <article class="process-card" data-reveal>
           <span class="process-number">02</span>
           <div class="process-icon">02</div>
-          <h3>Desenvolvimento</h3>
+          <h3>Criamos seu site</h3>
           <p>
-            Criamos uma apresentação digital moderna
-            para sua marca.
+            Desenvolvemos uma apresentação digital alinhada à sua marca.
           </p>
         </article>
         <article class="process-card" data-reveal>
           <span class="process-number">03</span>
           <div class="process-icon">03</div>
-          <h3>Seu site no ar</h3>
+          <h3>Publicação</h3>
           <p>
-            Após a finalização e aprovação,
-            seu projeto estará pronto para ser publicado.
+            Após a aprovação, colocamos seu site no ar.
           </p>
         </article>
       </div>
@@ -227,10 +224,9 @@ app.innerHTML = `
     <section class="section pricing" id="planos">
       <div class="pricing-intro" data-reveal>
         <span class="eyebrow">INVESTIMENTO</span>
-        <h2>Simples, transparente e profissional.</h2>
+        <h2>Seu negócio pode ter um site profissional com investimento acessível.</h2>
         <p>
-          Um investimento para fortalecer
-          a presença digital do seu negócio.
+          Um investimento para apresentar sua marca com profissionalismo na internet.
         </p>
       </div>
 
@@ -239,7 +235,7 @@ app.innerHTML = `
         <h3>R$ 300,00</h3>
         <div class="price-divider"></div>
 
-        <p>Mensalidade de <strong>R$ 249,90</strong>.</p>
+        <p>Mensalidade de <strong>R$ 149,99</strong>.</p>
         <p>Domínio .com.br grátis por 1 ano.</p>
 
         <a href="#contato" class="button-primary">
@@ -252,10 +248,10 @@ app.innerHTML = `
     <section class="section contact-section" id="contato">
       <div class="contact-content" data-reveal>
         <span class="eyebrow">VAMOS CONVERSAR?</span>
-        <h2>Seu próximo site começa aqui.</h2>
+        <h2>Sua marca merece ocupar seu espaço na internet.</h2>
         <p>
-          Conte um pouco sobre seu negócio.
-          Vamos conversar sobre seu projeto.
+          Conte para nós sobre seu negócio. Vamos conversar e começar
+          a construir sua presença digital.
         </p>
       </div>
       <a
@@ -282,6 +278,7 @@ app.innerHTML = `
   </main>
   <footer class="footer">
     <a href="#inicio" class="logo">RIZE<span>.</span>sites</a>
+    <p>RIZE.sites — Sua presença digital começa aqui.</p>
     <p>© ${new Date().getFullYear()} RIZE.sites. Todos os direitos reservados.</p>
   </footer>
 `;
