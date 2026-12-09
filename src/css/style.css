@@ -911,3 +911,26 @@ button {
     transform: none;
   }
 }
+
+/* AJUSTE VISUAL DO PORTFÓLIO RIZE.SITES */
+
+.portfolio-card {
+  padding-left: 3% !important;
+  padding-right: 3% !important;
+}
+
+.portfolio-card > div {
+  height: clamp(260px, 48vw, 520px);
+  aspect-ratio: auto !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfolio-card > div img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain !important;
+  object-position: center;
+  display: block;
+}
