@@ -971,3 +971,11 @@ button {
   object-position: center;
   display: block;
 }
+
+
+/* Mantém a fita promocional em movimento mesmo com redução de movimento ativa. */
+@media (prefers-reduced-motion: reduce) {
+  .promo-track {
+    animation: promoMove 22s linear infinite !important;
+  }
+}
